@@ -4,7 +4,7 @@
 **Tagline:** _"Because even in 2G villages, your mon (mind) deserves 4G care."_  
 
 ---
- **Live Demo:** [https://bhaloachoto.vercel.app/](https://bhaloachoto.vercel.app/)
+ **Live Demo:** [https://bhaloachoto.vercel.app/](https://sidratul-tanha.github.io/BhaloAchoTo/)
 ---
 
 ## 📖 Project Overview
